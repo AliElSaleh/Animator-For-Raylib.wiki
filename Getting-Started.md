@@ -1,4 +1,3 @@
-# Getting Started
 ## Prerequisites
 
 Here is what you need to have set up to get started using AnimatorForRaylib.
