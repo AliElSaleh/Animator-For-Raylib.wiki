@@ -64,4 +64,4 @@ int main()
 Build and run the application.
 
 ## Result
-![](AnimatorDemo.gif)
+![Animator Demo](AnimatorDemo.gif)
