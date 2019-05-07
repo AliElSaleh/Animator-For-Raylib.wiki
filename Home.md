@@ -64,4 +64,4 @@ int main()
 Build and run the application.
 
 ## Result
-![Animator Demo](AnimatorDemo.gif)
+![Animator Demo](https://github.com/AliElSaleh/Animator-For-Raylib/blob/master/AnimatorDemo.gif)
