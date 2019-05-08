@@ -301,6 +301,20 @@ Is the animator currently on the column number specified?
 
 ***
 
+### bool IsAtFirstFrameOfSpriteSheet() const
+Is the animator currently on the first frame of the sprite-sheet?  
+
+**_Returns_**: If the animator is on the first frame of the sprite-sheet, true. Otherwise, false.
+
+***
+
+### bool IsAtLastFrameOfSpriteSheet() const
+Is the animator currently on the last frame of the sprite-sheet?  
+
+**_Returns_**: If the animator is on the last frame of the sprite-sheet, true. Otherwise, false.
+
+***
+
 ### bool IsAtFirstFrame() const
 Is the animator currently on the first frame of a current row?  
 
