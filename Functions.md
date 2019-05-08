@@ -240,7 +240,7 @@ Stop the animation from playing.
     )  
 Pause the animation.
 
-**_bToggle_**: If true, flip-flop between pausing and un-pausing the animation every time when called. If false, pause the animation. You need to call [UnPause](https://github.com/)) to start the animation again.
+**_bToggle_**: If true, flip-flop between pausing and un-pausing the animation every time when called. If false, pause the animation. You need to call [UnPause](https://github.com/AliElSaleh/Animator-For-Raylib/wiki/Functions#void-unpause) to start the animation again.
 
 ***
 
