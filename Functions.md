@@ -218,7 +218,7 @@ Jump to the next column index.
 ### void PreviousColumn()  
 Jump to the previous column index.
 
-## Controls
+## Playback Controls
 ### void Play()  
 Play animation from the current frame.
 
@@ -246,3 +246,18 @@ Pause the animation.
 
 ### void UnPause()
 UnPause the animation. (Start playing)
+
+***
+
+### void Forward()
+Set the play mode to forward.
+
+***
+
+### void Reverse
+    (
+        const bool bToggle = false
+    )
+Set the play mode to reverse.
+
+**_bToggle_**: If true, flip-flop between reversing and un-reversing the play mode every time when called. If false, reverse the play mode. You need to call [Forward](https://github.com/AliElSaleh/Animator-For-Raylib/wiki/Functions#void-forward) to un-reverse.
