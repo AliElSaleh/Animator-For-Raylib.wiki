@@ -191,11 +191,21 @@ Jump to the last column.
 ***
 
 ### void GoToFirstFrame()  
-Jump to the first frame in the sprite sheet.
+Jump to the first frame in the current row.
 
 ***
 
 ### void GoToLastFrame()  
+Jump to the last frame in the current row.
+
+***
+
+### void GoToFirstFrameInSpriteSheet()  
+Jump to the first frame in the sprite sheet.
+
+***
+
+### void GoToLastFrameInSpriteSheet()  
 Jump to the last frame in the sprite sheet.
 
 ***
