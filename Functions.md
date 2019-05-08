@@ -200,12 +200,12 @@ Jump to the last frame in the current row.
 
 ***
 
-### void GoToFirstFrameInSpriteSheet()  
+### void GoToFirstFrameOfSpriteSheet()  
 Jump to the first frame in the sprite sheet.
 
 ***
 
-### void GoToLastFrameInSpriteSheet()  
+### void GoToLastFrameOfSpriteSheet()  
 Jump to the last frame in the sprite sheet.
 
 ***
