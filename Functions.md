@@ -266,3 +266,98 @@ Set the play mode to reverse.
 
 ### void Restart()
 Restart the animation from the beginning.
+
+## Queries
+### bool IsAtFrame const
+    (
+        const unsigned int FrameNumber
+    )
+Is the animator currently on the frame number specified?
+
+**_FrameNumber_**: The frame number to query. (Zero based)  
+**_Returns_**: If the animator is on the frame number specified, true. Otherwise, false.
+
+***
+
+### bool IsAtRow const
+    (
+        const unsigned int RowNumber
+    )
+Is the animator currently on the row number specified?
+
+**_RowNumber_**: The row number to query. (Zero based)  
+**_Returns_**: If the animator is on the row number specified, true. Otherwise, false.
+
+***
+
+### bool IsAtColumn const
+    (
+        const unsigned int ColumnNumber
+    )
+Is the animator currently on the column number specified?
+
+**_ColumnNumber_**: The column number to query. (Zero based)  
+**_Returns_**: If the animator is on the column number specified, true. Otherwise, false.
+
+***
+
+### bool IsAtFirstFrame() const
+Is the animator currently on the first frame of a current row?  
+
+**_Returns_**: If the animator is on the first frame, true. Otherwise, false.
+
+***
+
+### bool IsAtLastFrame() const
+Is the animator currently on the last frame of a current row?  
+
+**_Returns_**: If the animator is on the last frame, true. Otherwise, false.
+
+***
+
+### bool IsAtFirstRow() const
+Is the animator currently on the first row of the sprite-sheet?  
+
+**_Returns_**: If the animator is on the first row, true. Otherwise, false.
+
+***
+
+### bool IsAtLastRow() const
+Is the animator currently on the last row of the sprite-sheet?  
+
+**_Returns_**: If the animator is on the last row, true. Otherwise, false.
+
+***
+
+### bool IsAtFirstColumn() const
+Is the animator currently on the first column of a current row?  
+
+**_Returns_**: If the animator is on the first column, true. Otherwise, false.
+
+***
+
+### bool IsAtLastColumn() const
+Is the animator currently on the last column of a current row?  
+
+**_Returns_**: If the animator is on the last column, true. Otherwise, false.
+
+***
+
+### bool IsPlaying() const
+Is the animator currently playing?  
+
+**_Returns_**: If the animator is currently playing, true. Otherwise, false.
+
+***
+
+### bool IsStartedPlaying() const
+Has the animator started playing?  
+
+**_Returns_**: If the animator started playing, true. Otherwise, false.
+
+***
+
+### bool IsFinishedPlaying() const
+Has the animator finished playing?  
+
+**_Returns_**: If the animator has animator finished playing, true. Otherwise, false. 
