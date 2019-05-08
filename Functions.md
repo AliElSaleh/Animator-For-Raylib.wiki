@@ -261,3 +261,8 @@ Set the play mode to forward.
 Set the play mode to reverse.
 
 **_bToggle_**: If true, flip-flop between reversing and un-reversing the play mode every time when called. If false, reverse the play mode. You need to call [Forward](https://github.com/AliElSaleh/Animator-For-Raylib/wiki/Functions#void-forward) to un-reverse.
+
+***
+
+### void Restart()
+Restart the animation from the beginning.
