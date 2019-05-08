@@ -175,3 +175,52 @@ Jump to the first row.
 
 ***
 
+### void GoToFirstColumn()  
+Jump to the first column.
+
+***
+
+### void GoToLastRow()  
+Jump to the last row.
+
+***
+
+### void GoToLastColumn()  
+Jump to the last column.
+
+***
+
+### void GoToFirstFrame()  
+Jump to the first frame in the sprite sheet.
+
+***
+
+### void GoToLastFrame()  
+Jump to the last frame in the sprite sheet.
+
+***
+
+### void NextRow()  
+Jump to the next row index.
+
+***
+
+### void PreviousRow()  
+Jump to the previous row index.
+
+***
+
+### void NextColumn()  
+Jump to the next column index.
+
+***
+
+### void PreviousColumn()  
+Jump to the previous column index.
+
+## Controls
+### void Play()  
+Play animation from the current frame.
+
+### void Play()  
+Play animation from the current frame.
