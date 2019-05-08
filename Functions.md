@@ -222,5 +222,27 @@ Jump to the previous column index.
 ### void Play()  
 Play animation from the current frame.
 
-### void Play()  
-Play animation from the current frame.
+***
+
+### void Start()  
+Start the animation when it has been paused or has been stopped.
+
+***
+
+### void Stop()  
+Stop the animation from playing.
+
+***
+
+### void Pause
+    (
+        const bool bToggle = false
+    )  
+Pause the animation.
+
+**_bToggle_**: If true, flip-flop between pausing and un-pausing the animation every time when called. If false, pause the animation. You need to call [UnPause](https://github.com/)) to start the animation again.
+
+***
+
+### void UnPause()
+UnPause the animation. (Start playing)
