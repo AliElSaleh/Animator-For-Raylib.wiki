@@ -2,7 +2,7 @@
 
 ## Constructor
 
-### Animator 
+### Animator  
     (
         const char* AnimatorName, 
         unsigned int NumOfFramesPerRow, 
@@ -12,6 +12,7 @@
         bool bContinuous = false, 
         bool bLooping = true 
     )
+Creates an animator instance. 
  
 **_AnimatorName_**: A name the animator will be identified by.  
 **_NumOfFramesPerRow_**: The amount of frames/columns in a row.  
@@ -26,6 +27,8 @@
     (        
         const Texture2D& Sprite 
     )  
+Assigns a sprite for the animator to use. (This should be called once)  
+
 **_Sprite_**: The sprite the animator will use.
 
 ***
@@ -33,37 +36,142 @@
 ### void SetLooping
     (
         const bool bLooping
-    )
-**_bLooping_**: Set whether the animator should loop.  
+    )  
+Set whether the animator should loop or not.  
+
+**_bLooping_**: Should the animator loop?  
 
 ***
 
 ### void SetContinuous
     (
         const bool bIsContinuous
-    )
-**_bIsContinuous_**: Set whether the animator should go to the next row in the sprite sheet.  
+    )  
+Set whether the animator should go to the next row in the sprite sheet or not.  
+
+**_bIsContinuous_**: Should the animator continue to the next row?  
+
+***
+
+### void SetFramerate
+    (
+        const unsigned int Framerate
+    )  
+Set a new framerate the animator will use.  
+
+**_Framerate_**: The new speed of animation.  
 
 ## Getters
-### unsigned int GetTotalFrames() const;
+### Texture2D GetSprite() const
+**_Returns_**: The sprite texture.  
+***
+### Rectangle GetFrameRec() const
+**_Returns_**: The Frame rectangle. (Used for drawing the sprite)  
+***
+### unsigned int GetTotalFrames() const
 **_Returns_**: The total amount of frames in the sprite-sheet.  
-### unsigned int GetTotalRows() const;
+***
+### unsigned int GetTotalRows() const
 **_Returns_**: The total rows in the sprite-sheet. 
-### unsigned int GetTotalColumns() const;
+***
+### unsigned int GetTotalColumns() const
 **_Returns_**: The total columns per row. 
-### unsigned int GetCurrentFrame() const;
+***
+### unsigned int GetCurrentFrame() const
 **_Returns_**: The current frame the animator is on. (Zero based) 
-### unsigned int GetCurrentRow() const;
+***
+### unsigned int GetCurrentRow() const
 **_Returns_**: The current row the animator is on. (Zero based) 
-### unsigned int GetCurrentColumn() const;
+***
+### unsigned int GetCurrentColumn() const
 **_Returns_**: The current column the animator is on. (Zero based) 
-### unsigned int GetTotalTimeInFrames() const;
+***
+### unsigned int GetTotalTimeInFrames() const
 **_Returns_**: The total time the animation will take to finish in frames. 
-### unsigned int GetTimeRemainingInFrames() const;
+***
+### unsigned int GetTimeRemainingInFrames() const
 **_Returns_**: The time remaining in frames. 
+***
 ### float GetTotalTimeInSeconds() const;
 **_Returns_**: The total time the animation will take to finish in seconds. 
-### float GetTimeRemainingInSeconds() const;
+***
+### float GetTimeRemainingInSeconds() const
 **_Returns_**: The time remaining in seconds. 
-### const char* GetName() const;
+***
+### const char* GetName() const
 **_Returns_**: The name of the animator. 
+
+***
+
+## Utilities
+### void ChangeSprite
+    (
+        const Texture2D& NewSprite, 
+        unsigned int NumOfFramesPerRow, 
+        unsigned int NumOfRows, 
+        unsigned int Speed, 
+        float DelayInSeconds = 0.0f, 
+        bool bPlayInReverse = false, 
+        bool bContinuous = false, 
+        bool bLooping = true
+    )
+Changes the sprite the animator is using.  
+
+**_NewSprite_**: The new sprite the animator will change to. Will reset to beginning frame.  
+**_NumOfFramesPerRow_**: The amount of frames/columns in a row.  
+**_NumOfRows_**: The amount of rows in the sprite sheet.  
+**_Speed_**: The animation speed in frames per second.  
+**_DelayInSeconds_**: The amount of time (in seconds) to change to the new sprite. A value of 0.0f is instant/no delay.  
+**_bPlayInReverse_**: Should the animator play the new sprite in reverse play mode?  
+**_bContinuous_**: Should the animator automatically go to the next row in the sprite sheet?  
+**_bLooping_**: Should the animator loop indefinitely?
+
+***
+
+### void FlipSprite
+    (
+        bool bHorizontalFlip, 
+        bool bVerticalFlip = true
+    )
+Flips the sprite-sheet horizontally or vertically, or both.  
+
+**_bHorizontalFlip_**: Flips the sprite sheet horizontally. DOES NOT WORK, set this to false.  
+**_bVerticalFlip_**: Flips the sprite sheet vertically.  
+
+***
+
+### void GoToFrame
+    (
+        const unsigned int FrameNumber
+    )
+Jump to a frame in the sprite-sheet.
+
+**_FrameNumber_**: The frame number in the sprite sheet. (Zero-based)  
+
+***
+
+### void GoToRow
+    (
+        const unsigned int RowNumber
+    )
+Jump to a row in the sprite-sheet.
+
+**_RowNumber_**: The row number in the sprite sheet. (Zero-based)  
+
+***
+
+### void GoToColumn
+    (
+        const unsigned int ColumnNumber
+    )
+Jump to a column in the current row.
+
+**_ColumnNumber_**: The column number in the sprite sheet. (Zero-based)  
+
+***
+
+### void GoToFirstRow()  
+Jump to the first row.
+
+***
+
