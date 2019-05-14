@@ -384,4 +384,4 @@ Has the animator started playing?
 ### bool IsFinishedPlaying() const
 Has the animator finished playing?  
 
-**_Returns_**: If the animator has animator finished playing, true. Otherwise, false. 
+**_Returns_**: If the animator finished playing, true. Otherwise, false. 
